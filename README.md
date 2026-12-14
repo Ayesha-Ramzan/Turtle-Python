@@ -20,11 +20,11 @@ https://github.com/user-attachments/assets/523fd864-0637-4106-8bcc-3d1a80f33be6
 
 ---
 
-## The Complete Life of Turtle — 5 Things It Can Do
+## The Complete Life of Turtle  5 Things It Can Do
 
 ---
 
-### 1 — Moving
+### 1. Moving
 
 ```python
 forward(100)    # move 100 pixels forward — draws a line
@@ -35,7 +35,7 @@ Turtle starts at center of screen facing right. `forward(100)` moves it 100 pixe
 
 ---
 
-### 2 — Turning
+### 2. Turning
 
 ```python
 right(90)       # turn 90 degrees clockwise (to the right)
@@ -46,7 +46,7 @@ Turning does NOT draw anything. It just changes the direction the turtle is faci
 
 ---
 
-### 3 — Pen Up and Pen Down
+### 3. Pen Up and Pen Down
 
 ```python
 penup()         # lift the pen — turtle moves WITHOUT drawing
@@ -71,7 +71,7 @@ Result: one line, then a gap, then another line.
 
 ---
 
-### 4 — Colors and Filling
+### 4. Colors and Filling
 
 ```python
 pencolor("red")       # color of the line being drawn
@@ -99,7 +99,7 @@ done()
 
 ---
 
-### 5 — Screen Setup
+### 5. Screen Setup
 
 ```python
 speed(0)          # how fast turtle draws
@@ -109,7 +109,7 @@ done()            # keep the window open when drawing finishes
 
 ---
 
-## Speed — Full Explanation
+## Speed Full Explanation
 
 ```python
 speed(1)    # slowest — good for learning, see every line being drawn
